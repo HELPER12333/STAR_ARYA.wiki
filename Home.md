@@ -1,0 +1,13 @@
+Welcome to the STAR_ARYA wiki!
+[_Footer.md](https://github.com/user-attachments/files/19614946/_Footer.md)
+[Advanced-topics.md](https://github.com/user-attachments/files/19614947/Advanced-topics.md)
+[Compiling-from-source.md](https://github.com/user-attachments/files/19614948/Compiling-from-source.md)
+[Developers.md](https://github.com/user-attachments/files/19614949/Developers.md)
+[Download-and-usage.md](https://github.com/user-attachments/files/19614950/Download-and-usage.md)
+[Governance-and-responsibilities.md](https://github.com/user-attachments/files/19614951/Governance-and-responsibilities.md)
+[Home.md](https://github.com/user-attachments/files/19614952/Home.md)
+[Regression-Tests.md](https://github.com/user-attachments/files/19614953/Regression-Tests.md)
+[Stockfish-FAQ.md](https://github.com/user-attachments/files/19614954/Stockfish-FAQ.md)
+[Terminology.md](https://github.com/user-attachments/files/19614955/Terminology.md)
+[UCI-&-Commands.md](https://github.com/user-attachments/files/19614956/UCI-.-Commands.md)
+[Useful-data.md](https://github.com/user-attachments/files/19614957/Useful-data.md)
